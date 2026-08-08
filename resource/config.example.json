@@ -1,0 +1,67 @@
+{
+  "quotation_number_format": "QT-{year}{month}{day}{hour}{minute}",
+  "output_directory": "generated_quotations",
+  "gst_percentage": 18.0,
+  "valid_until_days": 30,
+  "subject_line_format": "Sub: Quotation for supply of {item_type} - as per your enquiry",
+  "date_display_format": "%d-%m-%Y",
+  "round_off_total": true,
+  "ui_font_size": 13,
+
+  "_pdf_style_help": "Per-section font size in points and bold on/off. font_scale multiplies every size at once.",
+  "pdf_style": {
+    "font_scale": 1.0,
+    "company_name": { "size": 13, "bold": true },
+    "sender": { "size": 7.5, "bold": false },
+    "section_header": { "size": 9, "bold": true },
+    "details": { "size": 8, "bold": false },
+    "table_header": { "size": 8, "bold": true },
+    "items": { "size": 8, "bold": false },
+    "terms": { "size": 8, "bold": false },
+    "totals": { "size": 8, "bold": false }
+  },
+
+  "_placeholders": [
+    "Available in 'terms' and 'order_placement' text:",
+    "{branch_name} {branch_city} {branch_state} {branch_gstin} {branch_pincode} {branch_location} {jurisdiction}",
+    "{buyer_name} {buyer_city} {buyer_state} {buyer_gstin}",
+    "{tax_type} {supply_direction} {gst_percentage}",
+    "{our_company_name} {our_company_gstin} {quotation_number} {quotation_date} {valid_until_str}"
+  ],
+
+  "order_placement": {
+    "title": "ORDER PLACEMENT",
+    "text": "Purchase Order to be raised in favour of {our_company_name} (GSTIN {branch_gstin}), quoting this quotation number ({quotation_number}) and date."
+  },
+
+  "terms": [
+    {
+      "title": "Prices",
+      "text": "Prices quoted are Ex-Works {branch_location} and are exclusive of GST, which is charged extra as shown above."
+    },
+    {
+      "title": "Taxes & Duties",
+      "text": "{tax_type} as applicable at the time of dispatch ({supply_direction}). Any statutory change in taxes/duties shall be to the buyer's account."
+    },
+    {
+      "title": "Payment Terms",
+      "text": "100% advance along with Purchase Order."
+    },
+    {
+      "title": "Delivery Period",
+      "text": "1-2 weeks from the date of receipt of a technically & commercially clear Purchase Order and advance."
+    },
+    {
+      "title": "Warranty",
+      "text": "12 months from the date of installation or 12 months from the date of dispatch, whichever is earlier, against manufacturing defects. Consumables, wear-and-tear parts and damage from misuse are excluded."
+    },
+    {
+      "title": "Validity of Offer",
+      "text": "This quotation is valid up to the date shown in quotation details ({valid_until_str}). Prices are subject to revision thereafter."
+    },
+    {
+      "title": "Jurisdiction",
+      "text": "All disputes are subject to {jurisdiction} jurisdiction only."
+    }
+  ]
+}

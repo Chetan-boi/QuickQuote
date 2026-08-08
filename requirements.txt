@@ -1,0 +1,12 @@
+# QuickQuote runtime dependencies.
+#   pip install -r requirements.txt
+#
+# Pillow is not imported directly - ReportLab needs it to place the logo image
+# (resource/logo.jpg) in the quotation header.
+customtkinter>=5.2.2
+reportlab>=4.0.0
+pillow>=10.0.0
+
+# Only needed to build the standalone executable:
+#   pyinstaller QuickQuote.spec
+# pyinstaller>=6.0.0
