@@ -20,7 +20,16 @@
 
 It works offline, except that looking up a new PIN code sends it to the [India Post API](https://api.postalpincode.in).
 
-## Run it
+## Download
+
+Get it from the [latest release](https://github.com/Chetan-boi/QuickQuote/releases/latest) and unzip it into a folder you can write to, such as Documents. The apps aren't code-signed, so your system will warn you the first time:
+
+- **Windows:** choose *More info*, then *Run anyway*.
+- **macOS (Apple Silicon):** open Terminal in the unzipped folder and run `xattr -dr com.apple.quarantine QuickQuote.app` before opening it. Without this, the app can't save its files. On an Intel Mac, build it yourself.
+
+Then open **Catalog & Settings** and add your company, a branch, bank details, clients and products.
+
+## Run from source
 
 You need Python 3.8 or newer with Tk 8.6 or newer.
 
@@ -34,8 +43,6 @@ python3 -m venv .venv
 
 On Windows, use `python` instead of `python3`, and `.venv\Scripts\` instead of `.venv/bin/`.
 
-Then open **Catalog & Settings** and add your company, a branch, bank details, clients and products.
-
 ## Blank window on macOS?
 
 The Python that comes with macOS has an old Tk (8.5) that opens the window but draws nothing. Install a newer one from [python.org](https://www.python.org/downloads/) or with Homebrew:
@@ -44,7 +51,7 @@ The Python that comes with macOS has an old Tk (8.5) that opens the window but d
 brew install python-tk
 ```
 
-Delete the `.venv` folder and follow the steps above again with the new Python. If a downloaded `QuickQuote.app` is blank, build it yourself as shown below.
+Delete the `.venv` folder and follow the steps above again with the new Python. If a downloaded `QuickQuote.app` is blank, it's from before v1.0.2, so get the latest release.
 
 ## Build the app
 
