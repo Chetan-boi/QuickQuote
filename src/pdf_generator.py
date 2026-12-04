@@ -120,10 +120,7 @@ def generate_quotation_pdf(company, quotation_number, date_created, items, total
     default branch, then to the legacy company_settings record.
     """
     config = database.load_config()
-    if getattr(sys,'frozen',False):
-        project_dir=os.path.dirname(sys.executable)
-    else:
-        project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    project_dir = database.get_base_dir()
     # "output_directory" may be relative to the project (the default) or an
     # absolute path, so quotations can be written straight to a shared drive.
     configured_dir = (config.get("output_directory") or "generated_quotations").strip()

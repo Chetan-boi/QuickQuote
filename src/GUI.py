@@ -1554,6 +1554,16 @@ class QuickQuoteApp(ctk.CTk):
             pass
         self.schedule_quotation_number_check()
 
+def check_tk_version():
+    # Apple's own Python ships Tk 8.5, which opens the window but draws nothing in it
+    if tk.TkVersion < 8.6:
+        sys.exit(
+            f"QuickQuote needs Tk 8.6 or newer, but this Python ({sys.executable}) has Tk {tk.TkVersion}.\n"
+            "On macOS, install Python from python.org, or run: brew install python-tk"
+        )
+
+
 if __name__ == "__main__":
+    check_tk_version()
     app = QuickQuoteApp()
     app.mainloop()

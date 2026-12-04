@@ -51,7 +51,7 @@ QuickQuote lets you manage clients, products, and branches — then generate pol
 
 ### Prerequisites
 
-- **Python 3.8+**
+- **Python 3.8+ with Tk 8.6 or newer.** On macOS, don't use Apple's `/usr/bin/python3`: its Tk 8.5 opens a blank window. Use Python from [python.org](https://www.python.org/downloads/) or `brew install python-tk`.
 - **pip**
 
 ### 1. Clone the repository
@@ -98,13 +98,13 @@ On first launch, open **Catalog & Settings** to fill in:
 ### 5. Build a standalone executable (optional)
 
 ```bash
-pip install pyinstaller
-pyinstaller QuickQuote.spec
+python -m pip install pyinstaller
+python -m PyInstaller QuickQuote.spec
 ```
 
-The result lands in `dist/QuickQuote.exe`. It is a **portable** build: it reads
+The result lands in `dist/`: `QuickQuote.exe` on Windows, `QuickQuote.app` on macOS. It is a **portable** build: it reads
 `resource/config.json` and writes `quickquote.db` and `generated_quotations/`
-**next to the executable**, not in the project folder. Keep it somewhere writable
+**next to the executable** (on macOS, next to `QuickQuote.app`), not in the project folder. Keep it somewhere writable
 such as your Desktop or a USB drive — placing it under `Program Files` will stop
 it creating its database.
 

@@ -7,8 +7,12 @@ import sys
 
 def get_base_dir():
     if getattr(sys, 'frozen', False):
-        # Running inside PyInstaller bundle
-        return os.path.dirname(sys.executable)
+        # Built app: config, logo, database and PDFs live next to the executable
+        exe_dir = os.path.dirname(sys.executable)
+        if exe_dir.endswith(".app/Contents/MacOS"):
+            # macOS: next to QuickQuote.app, not hidden inside it
+            return os.path.abspath(os.path.join(exe_dir, "..", "..", ".."))
+        return exe_dir
     else:
         # Running as normal script
         return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
