@@ -1,10 +1,15 @@
-# QuickQuote
+<h1 align="center">QuickQuote</h1>
+
+<p align="center">
+  A desktop app that makes GST quotation PDFs. Save your clients and products once,<br>
+  then pick them and click <em>Generate</em>. Your data stays on your computer.
+</p>
 
 > **Note:** This project was built mostly with AI and hasn't been independently reviewed. Check the prices and GST on a quotation before you send it.
 
-A desktop app that makes GST quotation PDFs. Save your clients and products once, then pick them and click *Generate*. Your data stays on your computer.
-
-<img width="800" alt="QuickQuote main window" src="https://github.com/user-attachments/assets/cd9c4312-b0c1-417d-bb37-fc01d27efab9" />
+<p align="center">
+  <img width="800" alt="QuickQuote main window" src="https://github.com/user-attachments/assets/cd9c4312-b0c1-417d-bb37-fc01d27efab9" />
+</p>
 
 ## What it does
 
