@@ -9,6 +9,8 @@
 
 ---
 
+> **Note:** This project was built mostly with AI and hasn't been independently reviewed. Check the prices and GST on a quotation before you send it.
+
 ## ✨ What It Does
 
 QuickQuote lets you manage clients, products, and branches — then generate polished, print-ready quotation PDFs in one click. Everything runs locally on your machine with zero cloud dependency.
